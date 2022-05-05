@@ -45,7 +45,17 @@ El Hardware que se tiene es un Raspberry PI 3 modelo B, que cuenta con 4 entrada
 
 Por otro lado el software mas optimo para usar la Raspberry PI 3 es con un sistema operativo propio de la compañía llamado Raspberry PI OS.
 
-###Conectividad
+### Conectividad
+La Raspberry PI 3 cuenta con las siguientes conexiones físicas:
+* 40 pines GPIO
+* 4 entradas USB 
+* 1 puerto Ethernet
+* 1 puerto HDMI
+* 1 salida de audio 3.5mm
+* 1 puerto para cámara de Raspberry
+* 1 puerto para display de Raspberry
+
+
 
 
 

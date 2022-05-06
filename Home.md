@@ -1,4 +1,6 @@
 # Raspberry Pi simulada con Azure
+## Integrantes
+Diego Bonilla y Juan Carlos Rubio
 ## Descripción
 Este documento tiene como propósito explicar y guiar el paso a paso a seguir para poder implementar y hacer uso del simulador online de Raspberry PI que ofrece Microsoft Azure y la conexión que este tiene con Cloud Azure IoT Hub.
  

@@ -55,6 +55,18 @@ La Raspberry PI 3 cuenta con las siguientes conexiones físicas:
 * 1 puerto para cámara de Raspberry
 * 1 puerto para display de Raspberry
 
+Cuenta con un chip BCM43438 que permite la conectividad wifi o bluetooth de forma integrada. El protocolo que se usa es el i2c, que es un bus de comunicaciones entre circuitos. Gracias a este se puede conectar la Raspberry PI al sensor BME280.
+
+El protocolo de aplicación usado fue el MQTT y se encarga de enviar y recibir mensajes con Azure y permite hacerlo mediante código en lenguaje Python o JavaScript.
+
+## Análisis de datos 
+Cada vez que el LED parpadea se envía un mensaje al portal IoT de Azure. Como hasta el momento no se ha conectado a alguna base de datos, no se puede acceder de forma visual. Sin embargo, si se puede ver gracias a los logs lo que se envía desde la simulación ya que queda guardado en la ejecución. Con esto se obtiene como información un ID del mensaje, un ID del dispositivo, la temperatura y la humedad.
+
+## Conclusión 
+En conclusión, Azure ofrece diversas herramientas que están relacionadas con la tecnología IoT, permitiendo a las personas implementar diferentes situaciones y solucionar problemas de manera simulada-real con el uso de lenguajes de programación. además de ofrecer un gran rendimiento y la capacidad de funcionar con diferentes tipos de sensores.
+
+
+
 
 
 
